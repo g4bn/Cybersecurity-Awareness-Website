@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Social Engineering Attacks</title>
+  <style>
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background-color: #121212;
+      color: #e0e0e0;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      background-color: #1e1e1e;
+      padding: 20px;
+      box-shadow: 0px 4px 10px rgba(0, 195, 255, 0.2);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #00c3ff;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #00ff99;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      color: #ffcc00;
+    }
+
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 10px 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: #00c3ff;
+      font-weight: bold;
+      transition: color 0.3s ease-in-out;
+    }
+
+    .nav-link:hover {
+      color: #ff4081;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    section {
+      margin: 40px auto;
+      padding: 20px;
+      width: 90%;
+      max-width: 900px;
+      background-color: #1e1e1e;
+      border-radius: 8px;
+      box-shadow: 0px 0px 10px rgba(0, 195, 255, 0.5);
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background-color: #2a2a2a;
+      border: 1px solid #00c3ff;
+      border-radius: 10px;
+      padding: 15px;
+      width: 200px;
+      box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.1);
+    }
+
+    .tips ul {
+      text-align: left;
+      display: inline-block;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #1e1e1e;
+      color: #00c3ff;
+      padding: 15px;
+      font-size: 1rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Social Engineering Attacks</h1>
+    <nav>
+      <ul>
+        <li><a href="dashboard.php" class="nav-link">Home</a></li>
+        <li><a href="attack-targets.html" class="nav-link">Attack Targets</a></li>
+        <li><a href="phishing-attacks.html" class="nav-link">Phishing Attacks</a></li>
+        <li><a href="malware-infections.html" class="nav-link">Malware Infections</a></li>
+        <li><a href="password-security.html" class="nav-link">Password Security</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>What is Social Engineering?</h2>
+      <p>Social engineering attacks manipulate human behavior to gain unauthorized access to systems, networks, or data. Instead of targeting software vulnerabilities, attackers exploit trust, curiosity, or fear.</p>
+    </section>
+
+    <section>
+      <h2>Common Social Engineering Techniques</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Phishing</h3>
+          <p>Deceptive emails or messages that trick users into revealing sensitive information.</p>
+        </div>
+        <div class="card">
+          <h3>Pretexting</h3>
+          <p>Attackers create a fabricated scenario to extract information from the victim.</p>
+        </div>
+        <div class="card">
+          <h3>Baiting</h3>
+          <p>Offering something enticing to trick the victim into taking action, like plugging in a USB drive.</p>
+        </div>
+        <div class="card">
+          <h3>Tailgating</h3>
+          <p>Following authorized personnel into restricted areas without permission.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips">
+      <h2>Tips to Prevent Social Engineering</h2>
+      <ul>
+        <li><strong>Be Skeptical of Unknown Contacts</strong> – Verify identities before sharing information.</li>
+        <li><strong>Educate Employees</strong> – Conduct regular training and simulations.</li>
+        <li><strong>Use Multi-Factor Authentication</strong> – Adds extra layers of security.</li>
+        <li><strong>Secure Physical Access</strong> – Implement badge systems and visitor logs.</li>
+        <li><strong>Report Suspicious Activity</strong> – Encourage a culture of security awareness.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Finals Project</p>
+  </footer>
+</body>
+</html>
